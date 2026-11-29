@@ -1,0 +1,72 @@
+[
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Na ơi, cậu có bao giờ mua tạp chí không?",
+    "en": "Na, do you ever buy magazines?",
+    "audio": "Bo1.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Có chứ! Tớ mua rất nhiều tạp chí.",
+    "en": "Sure! I buy lots of magazines.",
+    "audio": "Na1.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Cậu thường mua loại nào?",
+    "en": "What kind do you buy?",
+    "audio": "Bo2.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Chủ yếu là tạp chí thời trang á.",
+    "en": "Mostly fashion magazines.",
+    "audio": "Na2.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Cậu mua chúng bao lâu một lần?",
+    "en": "How often do you buy them?",
+    "audio": "Bo3.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Hằng tuần. Mẹ tớ nghĩ tớ kỳ lạ lắm!",
+    "en": "Every week. My mom thinks I'm crazy!",
+    "audio": "Na3.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Haha, vậy cậu có luôn vứt chúng đi sau khi đọc không?",
+    "en": "Haha, do you always throw them away after you read them?",
+    "audio": "Bo4.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Không, tớ giữ lại tất cả.",
+    "en": "No, I keep all of them.",
+    "audio": "Na4.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Biết đâu một ngày nào đó tớ sẽ trở thành người mẫu nổi tiếng thì sao? Hihi",
+    "en": "Who knows? Maybe I'll be a famous model someday.",
+    "audio": "Na5.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Tuyệt, tớ sẽ là fan số một của cậu",
+    "en": "Great! I'll be your number-one fan!",
+    "audio": "Bo5.mp3"
+  }
+]
