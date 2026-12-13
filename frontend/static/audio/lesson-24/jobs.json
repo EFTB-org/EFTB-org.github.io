@@ -1,0 +1,427 @@
+{
+  "english": [
+    [
+      "Lesson twenty-four. Your phone is so cool!",
+      "title.mp3"
+    ],
+    [
+      "Lesson focus. Describing features.",
+      "focus/eng/audio.mp3"
+    ],
+    [
+      "heavy",
+      "vocabs/eng/heavy.mp3"
+    ],
+    [
+      "light",
+      "vocabs/eng/light.mp3"
+    ],
+    [
+      "cheap",
+      "vocabs/eng/cheap.mp3"
+    ],
+    [
+      "expensive",
+      "vocabs/eng/expensive.mp3"
+    ],
+    [
+      "large",
+      "vocabs/eng/large.mp3"
+    ],
+    [
+      "small",
+      "vocabs/eng/small.mp3"
+    ],
+    [
+      "fast",
+      "vocabs/eng/fast.mp3"
+    ],
+    [
+      "slow",
+      "vocabs/eng/slow.mp3"
+    ],
+    [
+      "thick",
+      "vocabs/eng/thick.mp3"
+    ],
+    [
+      "thin",
+      "vocabs/eng/thin.mp3"
+    ],
+    [
+      "bright",
+      "vocabs/eng/bright.mp3"
+    ],
+    [
+      "dark",
+      "vocabs/eng/dark.mp3"
+    ],
+    [
+      "feature",
+      "vocabs/eng/feature.mp3"
+    ],
+    [
+      "design",
+      "vocabs/eng/design.mp3"
+    ],
+    [
+      "screen",
+      "vocabs/eng/screen.mp3"
+    ],
+    [
+      "camera",
+      "vocabs/eng/camera.mp3"
+    ],
+    [
+      "game apps",
+      "vocabs/eng/game_apps.mp3"
+    ],
+    [
+      "download",
+      "vocabs/eng/download.mp3"
+    ],
+    [
+      "voice-to-text",
+      "vocabs/eng/voice_to_text.mp3"
+    ],
+    [
+      "photo quality",
+      "vocabs/eng/photo_quality.mp3"
+    ],
+    [
+      "Describing features",
+      "sentences/group_1.mp3"
+    ],
+    [
+      "My or Your phone is  plus  adjective.",
+      "sentences/pattern_1_1.mp3"
+    ],
+    [
+      "My phone is light.",
+      "sentences/en_1_1_1.mp3"
+    ],
+    [
+      "Your phone is fast.",
+      "sentences/en_1_1_2.mp3"
+    ],
+    [
+      "My phone is black and silver.",
+      "sentences/en_1_1_3.mp3"
+    ],
+    [
+      "My or Your phone has  plus  noun phrase.",
+      "sentences/pattern_1_2.mp3"
+    ],
+    [
+      "My phone has a cool design.",
+      "sentences/en_1_2_1.mp3"
+    ],
+    [
+      "Your phone has a big screen.",
+      "sentences/en_1_2_2.mp3"
+    ],
+    [
+      "It has  or  It's got  plus  noun phrase.",
+      "sentences/pattern_1_3.mp3"
+    ],
+    [
+      "It has a nice camera.",
+      "sentences/en_1_3_1.mp3"
+    ],
+    [
+      "It's got some cool apps.",
+      "sentences/en_1_3_2.mp3"
+    ],
+    [
+      "Take turns saying a sentence from above and responding with a sentence that means the same thing.",
+      "lets_practice/instructions.mp3"
+    ],
+    [
+      "Teacher: It’s light.",
+      "lets_practice/item_1_1.mp3"
+    ],
+    [
+      "Student: It’s not heavy.",
+      "lets_practice/item_1_2.mp3"
+    ],
+    [
+      "Teacher: It’s got a cool design.",
+      "lets_practice/item_2_1.mp3"
+    ],
+    [
+      "Student: It has a cool design.",
+      "lets_practice/item_2_2.mp3"
+    ],
+    [
+      "1. What does Na's new phone look like?",
+      "comprehension/q1.mp3"
+    ],
+    [
+      "It has a cool design.",
+      "comprehension/a1.mp3"
+    ],
+    [
+      "2. What does Bo think about Na's phone?",
+      "comprehension/q2.mp3"
+    ],
+    [
+      "He thinks it's very light.",
+      "comprehension/a2.mp3"
+    ],
+    [
+      "3. What does Na often watch on her phone?",
+      "comprehension/q3.mp3"
+    ],
+    [
+      "She often watches videos.",
+      "comprehension/a3.mp3"
+    ],
+    [
+      "4. What does Na say about her phone's camera?",
+      "comprehension/q4.mp3"
+    ],
+    [
+      "It's great.",
+      "comprehension/a4.mp3"
+    ],
+    [
+      "5. What can Na download on her phone?",
+      "comprehension/q5.mp3"
+    ],
+    [
+      "She can download some cool game apps.",
+      "comprehension/a5.mp3"
+    ],
+    [
+      "Listen to the audio and imitate the speaker’s pronunciation, rhythm, and intonation.",
+      "pronunciation/instructions.mp3"
+    ],
+    [
+      "Two. Application",
+      "application/title.mp3"
+    ],
+    [
+      "Pair work. Work in pairs and create your own conversation. Take turns speaking and try to use the structures you have learned.",
+      "application/instructions.mp3"
+    ],
+    [
+      "Topic: Let's Talk About Our Phones!",
+      "application/topic.mp3"
+    ],
+    [
+      "Think about your own phone or imagine a phone you would like to have. Describe its features to your partner.",
+      "application/description.mp3"
+    ],
+    [
+      "Your conversation should include:",
+      "application/includes.mp3"
+    ],
+    [
+      "Describing the phone's appearance, size, weight or colour.",
+      "application/include_1.mp3"
+    ],
+    [
+      "Talking about its features, such as the screen, camera and apps.",
+      "application/include_2.mp3"
+    ],
+    [
+      "Using My or Your phone is  plus  adjective and My or Your phone has  plus  noun phrase.",
+      "application/include_3.mp3"
+    ],
+    [
+      "Example prompts:",
+      "application/prompts.mp3"
+    ],
+    [
+      "My phone is light and small.",
+      "application/example_1.mp3"
+    ],
+    [
+      "It has a big screen.",
+      "application/example_2.mp3"
+    ],
+    [
+      "It has a nice camera.",
+      "application/example_3.mp3"
+    ],
+    [
+      "The photo quality is very good.",
+      "application/example_4.mp3"
+    ],
+    [
+      "It has some cool game apps.",
+      "application/example_5.mp3"
+    ],
+    [
+      "Is that a new phone?",
+      "conversation/Bo1.mp3"
+    ],
+    [
+      "Yeah! It has a cool design.",
+      "conversation/Na1.mp3"
+    ],
+    [
+      "Can I see? Wow! It's very light.",
+      "conversation/Bo2.mp3"
+    ],
+    [
+      "Do you ever watch movies on it?",
+      "conversation/Bo3.mp3"
+    ],
+    [
+      "No, but I watch videos a lot. It has a really big screen.",
+      "conversation/Na2.mp3"
+    ],
+    [
+      "That's great! How's the camera?",
+      "conversation/Bo4.mp3"
+    ],
+    [
+      "Great! Here, smile! I'll take your picture.",
+      "conversation/Na3.mp3"
+    ],
+    [
+      "Wait! Let me pose first! Haha!",
+      "conversation/Bo5.mp3"
+    ],
+    [
+      "Haha! You look handsome!",
+      "conversation/Na4.mp3"
+    ],
+    [
+      "I know! Does it have many games?",
+      "conversation/Bo6.mp3"
+    ],
+    [
+      "No, but I can download some cool game apps.",
+      "conversation/Na5.mp3"
+    ],
+    [
+      "Cool! Let me try some games sometime!",
+      "conversation/Bo7.mp3"
+    ],
+    [
+      "Sure, Bo!",
+      "conversation/Na6.mp3"
+    ]
+  ],
+  "vietnamese": [
+    [
+      "Nặng",
+      "vocabs/vie/heavy.mp3"
+    ],
+    [
+      "Nhẹ",
+      "vocabs/vie/light.mp3"
+    ],
+    [
+      "Rẻ",
+      "vocabs/vie/cheap.mp3"
+    ],
+    [
+      "Đắt tiền",
+      "vocabs/vie/expensive.mp3"
+    ],
+    [
+      "Lớn",
+      "vocabs/vie/large.mp3"
+    ],
+    [
+      "Nhỏ, bé",
+      "vocabs/vie/small.mp3"
+    ],
+    [
+      "Nhanh",
+      "vocabs/vie/fast.mp3"
+    ],
+    [
+      "Chậm",
+      "vocabs/vie/slow.mp3"
+    ],
+    [
+      "Dày",
+      "vocabs/vie/thick.mp3"
+    ],
+    [
+      "Mỏng",
+      "vocabs/vie/thin.mp3"
+    ],
+    [
+      "Sáng",
+      "vocabs/vie/bright.mp3"
+    ],
+    [
+      "Tối, sẫm màu",
+      "vocabs/vie/dark.mp3"
+    ],
+    [
+      "Tính năng, đặc điểm",
+      "vocabs/vie/feature.mp3"
+    ],
+    [
+      "Thiết kế, kiểu dáng",
+      "vocabs/vie/design.mp3"
+    ],
+    [
+      "Màn hình",
+      "vocabs/vie/screen.mp3"
+    ],
+    [
+      "Máy ảnh, camera",
+      "vocabs/vie/camera.mp3"
+    ],
+    [
+      "Các ứng dụng trò chơi",
+      "vocabs/vie/game_apps.mp3"
+    ],
+    [
+      "Tải xuống",
+      "vocabs/vie/download.mp3"
+    ],
+    [
+      "Tính năng chuyển giọng nói thành văn bản",
+      "vocabs/vie/voice_to_text.mp3"
+    ],
+    [
+      "Chất lượng ảnh",
+      "vocabs/vie/photo_quality.mp3"
+    ],
+    [
+      "Mô tả đặc điểm",
+      "sentences/group_1_vi.mp3"
+    ],
+    [
+      "Điện thoại của tôi nhẹ.",
+      "sentences/vi_1_1_1.mp3"
+    ],
+    [
+      "Điện thoại của bạn nhanh.",
+      "sentences/vi_1_1_2.mp3"
+    ],
+    [
+      "Điện thoại của tôi có màu đen và bạc.",
+      "sentences/vi_1_1_3.mp3"
+    ],
+    [
+      "Điện thoại của tôi có thiết kế đẹp.",
+      "sentences/vi_1_2_1.mp3"
+    ],
+    [
+      "Điện thoại của bạn có màn hình lớn.",
+      "sentences/vi_1_2_2.mp3"
+    ],
+    [
+      "Nó có camera tốt.",
+      "sentences/vi_1_3_1.mp3"
+    ],
+    [
+      "Nó có một số ứng dụng thú vị.",
+      "sentences/vi_1_3_2.mp3"
+    ],
+    [
+      "Na vừa có một chiếc điện thoại mới. Bo rất tò mò và muốn khám phá những đặc điểm, tính năng thú vị của chiếc điện thoại này.",
+      "context/vie/context.mp3"
+    ]
+  ],
+  "context": "Na vừa có một chiếc điện thoại mới. Bo rất tò mò và muốn khám phá những đặc điểm, tính năng thú vị của chiếc điện thoại này."
+}

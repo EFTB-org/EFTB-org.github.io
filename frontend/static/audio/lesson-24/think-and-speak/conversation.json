@@ -1,0 +1,93 @@
+[
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Đây là điện thoại mới của cậu à?",
+    "en": "Is that a new phone?",
+    "audio": "Bo1.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Đúng rồi! Nó có thiết kế đẹp lắm.",
+    "en": "Yeah! It has a cool design.",
+    "audio": "Na1.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Cho tớ xem với! Wow, nhẹ thật đấy!",
+    "en": "Can I see? Wow! It's very light.",
+    "audio": "Bo2.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Cậu có bao giờ xem phim trên điện thoại không?",
+    "en": "Do you ever watch movies on it?",
+    "audio": "Bo3.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Không, nhưng tớ xem video trên đó nhiều lắm. Màn hình cũng lớn nữa!",
+    "en": "No, but I watch videos a lot. It has a really big screen.",
+    "audio": "Na2.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Đúng thật! Camera thì sao?",
+    "en": "That's great! How's the camera?",
+    "audio": "Bo4.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Đẹp lắm! Nè, cậu cười lên đi! Tớ chụp ảnh cho cậu nhé!",
+    "en": "Great! Here, smile! I'll take your picture.",
+    "audio": "Na3.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Đợi đã! Để tớ tạo dáng một chút! Haha!",
+    "en": "Wait! Let me pose first! Haha!",
+    "audio": "Bo5.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Hihi! Trông cậu đẹp trai đó!",
+    "en": "Haha! You look handsome!",
+    "audio": "Na4.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Tớ mà! Mà điện thoại có nhiều trò chơi không?",
+    "en": "I know! Does it have many games?",
+    "audio": "Bo6.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Không, nhưng tớ có thể tải xuống một số ứng dụng trò chơi thú vị.",
+    "en": "No, but I can download some cool game apps.",
+    "audio": "Na5.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Bo",
+    "text": "Tuyệt! Vậy hôm nào cho tớ chơi thử với nhé!",
+    "en": "Cool! Let me try some games sometime!",
+    "audio": "Bo7.mp3"
+  },
+  {
+    "type": "dialogue",
+    "speaker": "Na",
+    "text": "Okiee, luôn sẵn sàng nha Bo!",
+    "en": "Sure, Bo!",
+    "audio": "Na6.mp3"
+  }
+]
